@@ -112,35 +112,6 @@ h2 span { color: var(--green); }
 .timeline-tag { justify-self: end; margin-top: 12px; color: #617264; font-family: var(--mono); font-size: 8px; letter-spacing: .07em; text-align: right; }
 .timeline-tag-current { color: var(--green-dim); }
 
-.console-section { display: grid; grid-template-columns: .82fr 1.18fr; align-items: center; gap: 72px; padding: 91px 6.5% 94px; border-bottom: 1px solid var(--line); }
-.console-intro .eyebrow { margin-bottom: 19px; }
-.console-intro h2 { max-width: 300px; }
-.console-intro > p:not(.eyebrow) { max-width: 310px; margin: 17px 0 21px; color: var(--muted); font-size: 13px; line-height: 1.8; }
-code { color: var(--green); font-family: var(--mono); font-size: .95em; }
-.command-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.command-chips button { padding: 7px 11px; border: 1px solid var(--line-bright); border-radius: 2px; background: transparent; color: #a4b1a4; font-family: var(--mono); font-size: 10px; cursor: pointer; transition: border-color .18s, color .18s, background .18s; }
-.command-chips button::before { content: '> '; color: var(--green-dim); }
-.command-chips button:hover { border-color: var(--green-dim); background: rgba(165,255,108,.05); color: var(--green); }
-.interactive-terminal { min-width: 0; }
-.interactive-body { min-height: 193px; padding: 20px 21px 13px; font-family: var(--mono); font-size: 11px; }
-.console-output { min-height: 126px; max-height: 188px; overflow-y: auto; scrollbar-color: #314834 transparent; scrollbar-width: thin; }
-.console-output p { margin: 0 0 8px; line-height: 1.6; }
-.console-welcome { color: #dce7dc; }
-.console-hint { color: #718073; }
-.console-command { color: #e0e9df; }
-.console-command::before { content: 'minhneko ~ $ '; color: var(--green); }
-.console-response { padding-left: 10px; color: #9eac9d; white-space: pre-wrap; }
-.command-form { display: flex; align-items: center; gap: 10px; min-height: 36px; border-top: 1px solid var(--line); }
-.input-prompt { flex: 0 0 auto; display: flex; gap: 5px; color: var(--green); font-family: var(--mono); font-size: 10px; }
-.input-prompt b { color: #819684; font-weight: 400; }
-.input-prompt i { color: #c0d0bf; font-style: normal; }
-.command-form input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--text); font-family: var(--mono); font-size: 11px; caret-color: var(--green); }
-.command-form input::placeholder { color: #536256; }
-.command-form input:focus-visible { outline: 0; }
-.run-button { width: 25px; height: 25px; border: 1px solid #354837; background: transparent; color: var(--green); cursor: pointer; }
-.run-button:hover { border-color: var(--green); background: rgba(165,255,108,.08); }
-.footer-cursor { color: var(--green); animation: blink 1s step-end infinite; }
-
 .site-footer { min-height: 78px; display: flex; align-items: center; justify-content: space-between; color: #68756a; font-family: var(--mono); font-size: 9px; letter-spacing: .08em; }
 .footer-brand { color: #a2b0a3; font-size: 10px; }
 .footer-brand .brand-mark { font-size: 14px; }
@@ -152,10 +123,7 @@ code { color: var(--green); font-family: var(--mono); font-size: .95em; }
   .hero { min-height: 0; grid-template-columns: 1fr; gap: 42px; padding: 72px 3% 75px; }
   .hero-terminal { justify-self: start; max-width: 460px; }
   .hero-index { left: 3%; }
-  .journey-section, .console-section { padding-left: 3%; padding-right: 3%; }
-  .console-section { grid-template-columns: 1fr; gap: 31px; }
-  .console-intro h2 { max-width: none; }
-  .console-intro > p:not(.eyebrow) { max-width: 520px; }
+  .journey-section { padding-left: 3%; padding-right: 3%; }
   .timeline-entry { grid-template-columns: 52px 85px minmax(0, 1fr); }
   .timeline-tag { grid-column: 3; justify-self: start; margin-top: -13px; }
 }
@@ -180,11 +148,7 @@ code { color: var(--green); font-family: var(--mono); font-size: .95em; }
   .timeline-content h3 { font-size: 16px; }
   .timeline-content p { font-size: 12px; }
   .timeline-tag { grid-column: 2; grid-row: 3; margin-top: -1px; font-size: 7px; }
-  .console-section { padding-top: 72px; padding-bottom: 70px; }
   .window-bar { grid-template-columns: 1fr 2fr 1fr; padding: 0 10px; }
-  .interactive-body { padding-left: 13px; padding-right: 13px; }
-  .input-prompt { gap: 3px; font-size: 9px; }
-  .command-form { gap: 7px; }
   .site-footer { min-height: 88px; flex-wrap: wrap; gap: 5px 12px; padding: 18px 0; font-size: 8px; }
   .site-footer > span { order: 3; flex-basis: 100%; }
   .back-top { font-size: 8px; }

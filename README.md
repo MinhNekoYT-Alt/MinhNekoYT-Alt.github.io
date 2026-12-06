@@ -1,9 +1,11 @@
 # MinhNeko — Vibecoder
 
-Portfolio cá nhân theo phong cách terminal đen–xanh lá, ghi lại hành trình từ repository đầu tiên đến PlatinumCloud.
+Portfolio tĩnh theo phong cách terminal đen–xanh lá, giới thiệu MinhNeko và ba cột mốc trong hành trình.
 
-**Website:** <https://minhnekoyt-alt.github.io/>
+Mở `index.html` để xem trực tiếp hoặc chạy một máy chủ tĩnh trong thư mục này, ví dụ:
 
-Mở terminal trên trang và thử `help`, `about`, `journey` hoặc `projects`.
+```sh
+python3 -m http.server 3000 --bind 0.0.0.0
+```
 
-GitHub Pages được deploy tự động từ nhánh `main` bằng workflow có sẵn tại `.github/workflows/static.yml`.
+Trang chỉ trình bày thông tin và timeline; không có shell nhập lệnh hay JavaScript phía client.

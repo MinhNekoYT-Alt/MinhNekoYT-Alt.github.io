@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#080c09" />
     <meta name="description" content="MinhNeko — Vibecoder. Một hành trình từ repository đầu tiên đến PlatinumCloud." />
     <meta property="og:title" content="MinhNeko — Vibecoder" />
-    <meta property="og:description" content="Ba năm, ba cột mốc. Mở terminal và khám phá hành trình của MinhNeko." />
+    <meta property="og:description" content="Ba năm, ba cột mốc trong hành trình vibecoding của MinhNeko." />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="./minhneko-mark.svg" />
     <link rel="stylesheet" href="./styles.css" />
@@ -23,7 +23,6 @@
         <nav class="main-nav" aria-label="Điều hướng chính">
           <a href="#about">Giới thiệu</a>
           <a href="#journey">Hành trình</a>
-          <a href="#terminal">Terminal</a>
         </nav>
         <div class="online-state"><span class="status-dot" aria-hidden="true"></span><span>PROFILE ONLINE</span></div>
       </header>
@@ -91,38 +90,6 @@
           </div>
         </section>
 
-        <section class="console-section" id="terminal" aria-labelledby="console-title">
-          <div class="console-intro">
-            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> INTERACTIVE SHELL</p>
-            <h2 id="console-title">Thử gõ <span>một lệnh.</span></h2>
-            <p>Terminal nhỏ, vài thông tin gọn. Gõ <code>help</code> để xem những gì có thể hỏi.</p>
-            <div class="command-chips" aria-label="Lệnh gợi ý">
-              <button type="button" data-command="about">about</button>
-              <button type="button" data-command="journey">journey</button>
-              <button type="button" data-command="projects">projects</button>
-            </div>
-          </div>
-          <div class="terminal-card interactive-terminal">
-            <div class="window-bar">
-              <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="window-title">zsh — minhneko</span>
-              <span class="window-menu" aria-hidden="true">···</span>
-            </div>
-            <div class="interactive-body">
-              <div class="console-output" id="terminal-output" aria-live="polite" aria-label="Kết quả terminal">
-                <p class="console-welcome">MinhNeko shell <span class="result-muted">v1.0</span></p>
-                <p class="console-hint">Gõ <code>help</code> để bắt đầu.</p>
-              </div>
-              <form class="command-form" id="command-form" autocomplete="off">
-                <label class="input-prompt" for="command-input"><span>minhneko</span><b>~</b><i>$</i></label>
-                <input id="command-input" name="command" type="text" spellcheck="false" aria-label="Nhập lệnh terminal" placeholder="nhập lệnh..." />
-                <button class="run-button" type="submit" aria-label="Chạy lệnh">↵</button>
-              </form>
-            </div>
-            <div class="window-footer"><span>LOCAL SESSION</span><span>ENTER TO RUN <span class="footer-cursor">▌</span></span></div>
-          </div>
-        </section>
-
         <footer class="site-footer">
           <a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">&gt;_</span> MINHNEKO</a>
           <span>Được viết bằng sự tò mò<span class="footer-green">_</span></span>
@@ -130,6 +97,5 @@
         </footer>
       </main>
     </div>
-    <script src="./app.js" defer></script>
   </body>
 </html>
